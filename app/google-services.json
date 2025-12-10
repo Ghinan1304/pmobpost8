@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1093392014872",
+    "firebase_url": "https://nanprak-73442-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nanprak-73442",
+    "storage_bucket": "nanprak-73442.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093392014872:android:d61a43c86cfebd16722d6d",
+        "android_client_info": {
+          "package_name": "com.nane.pert8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0H_aXqS47bbjZ1uovzWTh5lQ6W7XUWMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093392014872:android:d505d32d72e7a1b4722d6d",
+        "android_client_info": {
+          "package_name": "com.nane.prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0H_aXqS47bbjZ1uovzWTh5lQ6W7XUWMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
